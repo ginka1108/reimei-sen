@@ -3,72 +3,72 @@
     "id": 1,
     "position": "upleft1",
     "team": "暁",
-    "player": "ヨーテル",
+    "player": "ren",
     "cardname": "天卓",
-    "rank": 3,
-    "score": -21.2
+    "rank": null,
+    "score": null
   },
   {
     "id": 2,
     "position": "upright1",
     "team": "旭光一閃",
-    "player": "黒羽織",
+    "player": "あまあん",
     "cardname": "天卓",
-    "rank": 2,
-    "score": 14.8
+    "rank": null,
+    "score": null
   },
   {
     "id": 3,
     "position": "bottomleft1",
     "team": "すべてを超えていけ",
-    "player": "饒舌",
+    "player": "比嘉秀仁",
     "cardname": "天卓",
-    "rank": 1,
-    "score": 56.3
+    "rank": null,
+    "score": null
   },
   {
     "id": 4,
     "position": "bottomright1",
     "team": "抜天ステージ",
-    "player": "かなへび",
+    "player": "日菜むい",
     "cardname": "天卓",
-    "rank": 4,
-    "score": -49.9
+    "rank": null,
+    "score": null
   },
   {
     "id": 5,
     "position": "upleft2",
-    "team": "暁",
-    "player": "高良匡史",
+    "team": null,
+    "player": "#N/A",
     "cardname": "元卓",
-    "rank": 1,
-    "score": 55.9
+    "rank": null,
+    "score": null
   },
   {
     "id": 6,
     "position": "upright2",
-    "team": "旭光一閃",
-    "player": "げんぶ",
+    "team": null,
+    "player": "#N/A",
     "cardname": "元卓",
-    "rank": 2,
-    "score": 8.3
+    "rank": null,
+    "score": null
   },
   {
     "id": 7,
     "position": "bottomleft2",
-    "team": "すべてを超えていけ",
-    "player": "神仙酵母",
+    "team": null,
+    "player": "#N/A",
     "cardname": "元卓",
-    "rank": 4,
-    "score": -48
+    "rank": null,
+    "score": null
   },
   {
     "id": 8,
     "position": "bottomright2",
     "team": "抜天ステージ",
-    "player": "ぶる",
+    "player": null,
     "cardname": "元卓",
-    "rank": 3,
-    "score": -16.2
+    "rank": null,
+    "score": null
   }
 ]
