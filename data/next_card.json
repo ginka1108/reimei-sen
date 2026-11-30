@@ -36,7 +36,7 @@
     "position": "upleft2",
     "team": "暁",
     "player": null,
-    "cardname": null,
+    "cardname": "元卓",
     "": null
   },
   {
@@ -44,7 +44,7 @@
     "position": "upright2",
     "team": "旭光一閃",
     "player": null,
-    "cardname": null,
+    "cardname": "元卓",
     "": null
   },
   {
@@ -52,7 +52,7 @@
     "position": "bottomleft2",
     "team": "すべてを超えていけ",
     "player": null,
-    "cardname": null,
+    "cardname": "元卓",
     "": null
   },
   {
@@ -60,7 +60,7 @@
     "position": "bottomright2",
     "team": "抜天ステージ",
     "player": null,
-    "cardname": null,
+    "cardname": "元卓",
     "": null
   }
 ]
