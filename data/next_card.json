@@ -34,7 +34,7 @@
   {
     "id": 5,
     "position": "upleft2",
-    "team": null,
+    "team": "暁",
     "player": null,
     "cardname": null,
     "": null
@@ -42,7 +42,7 @@
   {
     "id": 6,
     "position": "upright2",
-    "team": null,
+    "team": "旭光一閃",
     "player": null,
     "cardname": null,
     "": null
@@ -50,7 +50,7 @@
   {
     "id": 7,
     "position": "bottomleft2",
-    "team": null,
+    "team": "すべてを超えていけ",
     "player": null,
     "cardname": null,
     "": null
@@ -58,7 +58,7 @@
   {
     "id": 8,
     "position": "bottomright2",
-    "team": null,
+    "team": "抜天ステージ",
     "player": null,
     "cardname": null,
     "": null
