@@ -208,5 +208,25 @@
     "url": "https://note.com/reimeisenn/n/nf6d9d7d47f4a",
     "image_id": null,
     "image_url": "assets/images/1.png"
+  },
+  {
+    "id": 22,
+    "date": "2026-11-29",
+    "title": "決戦前夜",
+    "type": "review",
+    "description": "黎明戦弐期観戦記花2節元卓",
+    "url": "https://note.com/reimeisenn/n/nf0b829301e3c",
+    "image_id": null,
+    "image_url": "assets/images/1.png"
+  },
+  {
+    "id": 23,
+    "date": "2026-12-06",
+    "title": "連覇",
+    "type": "review",
+    "description": "黎明戦弐期観戦記花3節天卓",
+    "url": "https://note.com/reimeisenn/n/n9322e6378f2f",
+    "image_id": null,
+    "image_url": "assets/images/1.png"
   }
 ]
